@@ -1,0 +1,13 @@
+VisioFirm:
+  Software: VisioFirm
+  contributor: ''
+  date_created: '2025-12-01'
+  project_description: ''
+  project_name: VisioFirm
+  year: 2025
+names:
+- car
+nc: 1
+test: test/images
+train: train/images
+val: val/images
