@@ -35,6 +35,6 @@ pip install -r requirements.txt
 
 ## 已知局限与后续展望
 
-- 脚本中仍保留原工作机硬编码路径（如 `D:\code\model\best_bridge.pt`、`D:/Moshishibie/...`、`D:\bridge_dataset\...`），运行前请按本地路径修改。
+- 脚本中保留了本地路径占位默认值（如 `<MODEL_WEIGHT_PATH>`、`<DATA_YAML_PATH>`、`<DATASET_DIR>`），运行前请修改为实际本地路径。
 - 不含桥梁原始数据集图片与 `.pt` 权重文件。
 - **后续展望**：将路径与超参改为 `argparse` CLI 参数，补充更高分辨率与数据增强对照实验以提升召回率与 mAP。
